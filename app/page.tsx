@@ -75,8 +75,20 @@ export default function Home() {
             </ul>
           </section>
 
+          <section id="teaching">
+            <h2>Teaching Experience</h2>
+            <ul className="entries">
+              {teaching.map((t) => (
+                <li key={t.role}>
+                  {t.role}, {t.org}. <span className="m">({t.period})</span>
+                  <ul><li>{t.text}</li></ul>
+                </li>
+              ))}
+            </ul>
+          </section>
+
           <section id="experience">
-            <h2>Experience</h2>
+            <h2>Professional Experience</h2>
             <ul className="entries">
               {experience.map((e) => (
                 <li key={e.role}>
@@ -94,17 +106,6 @@ export default function Home() {
             </ul>
           </section>
 
-          <section id="teaching">
-            <h2>Teaching Experience</h2>
-            <ul className="entries">
-              {teaching.map((t) => (
-                <li key={t.role}>
-                  {t.role}, {t.org}. <span className="m">({t.period})</span>
-                  <ul><li>{t.text}</li></ul>
-                </li>
-              ))}
-            </ul>
-          </section>
 
           <section id="projects">
             <h2>Projects</h2>
